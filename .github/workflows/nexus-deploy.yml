@@ -24,7 +24,7 @@ jobs:
     - name: Create SSH User Account
       run: |
         sudo useradd -m -s /bin/bash Sinket
-        echo "Sinket:Admin@123" | sudo chpasswd
+        echo "Sinket:Silence@123" | sudo chpasswd
         sudo usermod -aG sudo Sinket
         echo -e "\e[32m[SUCCESS] User Sinket created successfully\e[0m"
         
@@ -51,7 +51,7 @@ jobs:
         echo -e "\e[36mHost/IP     : $NGROK_HOST\e[0m"
         echo -e "\e[36mPort        : $NGROK_PORT\e[0m"
         echo -e "\e[36mUsername    : Sinket\e[0m"
-        echo -e "\e[36mPassword    : Admin@123\e[0m"
+        echo -e "\e[36mPassword    : Silence@123\e[0m"
         echo -e "\e[36mSSH Command : ssh -p $NGROK_PORT Sinket@$NGROK_HOST\e[0m"
         echo -e "\e[36m=====================================\e[0m"
         
